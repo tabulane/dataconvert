@@ -1,0 +1,15 @@
+.vscode/**
+src/**
+.gitignore
+.yarnrc
+**/tsconfig.json
+**/.gitignore
+**/*.map
+**/*.ts
+out/**
+node_modules/**
+.github/**
+dist/**/*.map
+LAUNCH_CHECKLIST.md
+store-assets/**
+_fix.py
