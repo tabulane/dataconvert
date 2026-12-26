@@ -1,0 +1,140 @@
+{
+  "name": "dataconvert",
+  "displayName": "DataConvert - JSON CSV YAML Converter",
+  "description": "Convert and preview JSON, CSV, TSV and YAML locally in VS Code. Pro unlocks file export and unlimited records.",
+  "version": "1.0.0",
+  "publisher": "tabulane",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tabulane/dataconvert.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tabulane/dataconvert/issues"
+  },
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "json",
+    "csv",
+    "tsv",
+    "yaml",
+    "convert",
+    "converter",
+    "export"
+  ],
+  "activationEvents": [],
+  "main": "./dist/extension.js",
+  "galleryBanner": {
+    "color": "#1E2433",
+    "theme": "dark"
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run bundle",
+    "compile": "tsc -p ./",
+    "bundle": "esbuild src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node --target=node18",
+    "watch": "esbuild src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node --target=node18 --watch --sourcemap",
+    "test": "npm run compile && node --test out/test/",
+    "package": "vsce package --allow-missing-repository",
+    "publish:marketplace": "vsce publish --allow-missing-repository"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "dataconvert.convert",
+        "title": "DataConvert: Convert to..."
+      },
+      {
+        "command": "dataconvert.convertToJson",
+        "title": "DataConvert: Convert to JSON"
+      },
+      {
+        "command": "dataconvert.convertToCsv",
+        "title": "DataConvert: Convert to CSV"
+      },
+      {
+        "command": "dataconvert.convertToYaml",
+        "title": "DataConvert: Convert to YAML"
+      },
+      {
+        "command": "dataconvert.convertToTsv",
+        "title": "DataConvert: Convert to TSV"
+      },
+      {
+        "command": "dataconvert.replaceConverted",
+        "title": "DataConvert: Convert and Replace"
+      },
+      {
+        "command": "dataconvert.exportConverted",
+        "title": "DataConvert: Export Converted File (Pro)"
+      },
+      {
+        "command": "dataconvert.batchConvert",
+        "title": "DataConvert: Batch Convert Folder (Pro)"
+      },
+      {
+        "command": "dataconvert.openPurchasePage",
+        "title": "DataConvert: Buy Pro License"
+      },
+      {
+        "command": "dataconvert.activateLicense",
+        "title": "DataConvert: Activate License Key"
+      },
+      {
+        "command": "dataconvert.deactivateLicense",
+        "title": "DataConvert: Deactivate License Key"
+      },
+      {
+        "command": "dataconvert.showLicenseStatus",
+        "title": "DataConvert: Show License Status"
+      }
+    ],
+    "configuration": {
+      "title": "DataConvert",
+      "properties": {
+        "dataconvert.purchaseUrl": {
+          "type": "string",
+          "default": "https://tabulane.gumroad.com/l/dataconvert-pro",
+          "description": "URL of the Gumroad product page. Set this before publishing."
+        },
+        "dataconvert.gumroadProductId": {
+          "type": "string",
+          "default": "6PDYJQk6XbYZM8w_rCURNA==",
+          "description": "Gumroad product_id from the License key block on the product Content tab."
+        },
+        "dataconvert.csvDelimiter": {
+          "type": "string",
+          "default": ",",
+          "description": "Delimiter used when converting to CSV. Use the Convert to TSV command for tab-separated output."
+        },
+        "dataconvert.csvQuoteAll": {
+          "type": "boolean",
+          "default": false,
+          "description": "Quote every cell when converting to CSV or TSV."
+        },
+        "dataconvert.indent": {
+          "type": "number",
+          "default": 2,
+          "minimum": 0,
+          "maximum": 8,
+          "description": "Indentation width for JSON and YAML output."
+        }
+      }
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.0.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "yaml": "^2.5.0"
+  }
+}
