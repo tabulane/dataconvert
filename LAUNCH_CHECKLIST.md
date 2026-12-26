@@ -32,13 +32,12 @@ Marketplace掲載ページや購入画面に出ないことを必ず確認して
 
 ## 3. VS Code Marketplace発行者アカウント
 
-- [ ] Microsoftアカウントで [Publisher管理ページ](https://marketplace.visualstudio.com/manage/publishers/) を開く
-- [ ] `package.json` の `publisher` と同じIDで発行者を作成
-- [ ] 表示名（Name）はブランド名にする。本名は入れない
-- [ ] 連絡先メールはブランド用サポートメールにする
-      （Marketplace規約上、サポート用連絡先が表示されることがあります）
-- [ ] Azure DevOpsで個人用PATを作成（Marketplace管理スコープ）し、
-      `npx vsce login <publisher-id>` でログイン
+- [x] Microsoftアカウントで [Publisher管理ページ](https://marketplace.visualstudio.com/manage/publishers/) を開く
+- [x] `package.json` の `publisher` と同じID（`tabulane`）で発行者を作成済み
+- [x] 表示名（Name）は `Tabulane`。本名は入れていない
+- [x] 連絡先メールはブランド用サポートメール `tabulane.support@gmail.com`
+- [x] PATの代わりに Trusted Publishing ポリシーを作成済み
+      （GitHub tabulane/dataconvert、workflow `publish.yml`、PAT不要）
   - Verified Publisher バッジはドメイン登録から6ヶ月等が条件のため、当初は未取得で公開可
 
 ## 4. 公開前の最終確認
@@ -71,7 +70,8 @@ Marketplace掲載ページや購入画面に出ないことを必ず確認して
 
 ## 6. 公開と集客
 
-- [ ] `npm run publish:marketplace`（PATでログイン済みであること）
+- [x] GitHub Actions（Trusted Publishing / OIDC）でMarketplaceへ公開済み
+      （`tabulane.dataconvert v1.0.0`、管理画面では Verifying 状態で登録）
 - [ ] 掲載ページのスクリーンショット・READMEのキーワード（json csv yaml convert export）を整える
 - [ ] Reddit `r/vscode`、dev.to、X等で「困りごと→変換デモ動画」を投稿
 - [ ] 不具合報告用のissueテンプレートを用意し、サポートメールへの返信を習慣化
