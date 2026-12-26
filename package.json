@@ -39,7 +39,7 @@
     "compile": "tsc -p ./",
     "bundle": "esbuild src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node --target=node18",
     "watch": "esbuild src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node --target=node18 --watch --sourcemap",
-    "test": "npm run compile && node --test out/test/",
+    "test": "npm run compile && node --test out/test/*.test.js",
     "package": "vsce package --allow-missing-repository",
     "publish:marketplace": "vsce publish --allow-missing-repository"
   },
