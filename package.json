@@ -2,7 +2,7 @@
   "name": "dataconvert",
   "displayName": "DataConvert - JSON CSV YAML Converter",
   "description": "Convert and preview JSON, CSV, TSV and YAML locally in VS Code. Pro unlocks file export and unlimited records.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "tabulane",
   "license": "MIT",
   "repository": {

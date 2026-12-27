@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Refresh the extension icon with a refined supersampled design.
+
 ## 1.0.0
 
 - JSON / CSV / TSV / YAML conversion with fully local processing
