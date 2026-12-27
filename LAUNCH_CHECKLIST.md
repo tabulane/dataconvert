@@ -15,7 +15,7 @@ Marketplace掲載ページや購入画面に出ないことを必ず確認して
 ## 2. Gumroadで商品を作る
 
 - [x] Gumroadアカウントのプロフィール名をブランド名にする（ユーザー名：`tabulane`）
-- [x] デジタル商品を作成済み：DataConvert Pro（買い切り $99、ステータス：ドラフト）
+- [x] デジタル商品を作成済み：DataConvert Pro（買い切り $29、ステータス：公開中）
 - [x] コンテンツに **License key** ブロックを追加してライセンスキーを有効化
 - [x] 商品ページのURL `https://tabulane.gumroad.com/l/dataconvert-pro` を
       `dataconvert.purchaseUrl` の **default** に設定済み
@@ -28,7 +28,7 @@ Marketplace掲載ページや購入画面に出ないことを必ず確認して
 - [x] PayPal Connect は接続していない（有効にするとPayPal画面で名前・メールが見えることがあります）
 - [x] 入金方法（payout method）を接続済み（本人操作）
 - [x] メールアドレス確認済み
-- [x] **Publish済み**（公開URL：https://tabulane.gumroad.com/l/dataconvert-pro 、価格 $99）
+- [x] **Publish済み**（公開URL：https://tabulane.gumroad.com/l/dataconvert-pro 、価格 $29 ※2026-12-27に $99 から変更）
 
 ## 3. VS Code Marketplace発行者アカウント
 
