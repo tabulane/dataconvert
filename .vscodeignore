@@ -11,6 +11,7 @@ node_modules/**
 .github/**
 dist/**/*.map
 LAUNCH_CHECKLIST.md
+EVIDENCE.md
 tools/**
 store-assets/**
 _fix.py
