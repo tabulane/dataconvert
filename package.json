@@ -2,7 +2,7 @@
   "name": "dataconvert",
   "displayName": "DataConvert - JSON CSV YAML Converter",
   "description": "Convert and preview JSON, CSV, TSV and YAML locally in VS Code. Pro unlocks file export and unlimited records.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publisher": "tabulane",
   "license": "MIT",
   "repository": {
@@ -123,6 +123,11 @@
           "minimum": 0,
           "maximum": 8,
           "description": "Indentation width for JSON and YAML output."
+        },
+        "dataconvert.allAccessProductId": {
+          "type": "string",
+          "default": "",
+          "description": "Gumroad product_id of the Tabulane All-Access subscription product. Keys from that product also activate Pro."
         }
       }
     }
